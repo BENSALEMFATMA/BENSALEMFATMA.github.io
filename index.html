@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fatma Ben Salem</title>
+    <meta name="description" content="Portfolio de Fatma Ben Salem, étudiante en Business Intelligence à la recherche d’un stage en Business Intelligence et analyse de données." />
+    <link rel="canonical" href="https://bensalemfatma.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bensalemfatma.github.io/" />
+    <meta property="og:title" content="Fatma Ben Salem, étudiante en Business Intelligence" />
+    <meta property="og:description" content="À la recherche d’un stage en Business Intelligence et analyse de données." />
+    <meta property="og:image" content="https://bensalemfatma.github.io/art/share.jpg" />
+    <meta name="theme-color" content="#a9b99f" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      (function () {
+        var get = function (k) { try { return localStorage.getItem(k) } catch (e) { return null } }
+        var t = get('theme')
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.dataset.theme = t
+        var l = document.createElement('link')
+        l.rel = 'preload'; l.as = 'image'; l.href = './art/scene-' + (t === 'dark' ? 'night' : 'day') + '.webp'
+        document.head.appendChild(l)
+      })()
+    </script>
+    <script type="module" crossorigin src="./assets/index-BzibOKzX.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BTOfFl0G.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
